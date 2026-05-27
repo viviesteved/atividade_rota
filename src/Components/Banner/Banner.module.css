@@ -1,0 +1,7 @@
+.banner{
+    padding: 3rem 7.5rem 6.25rem;
+    background-color: pink;
+    color: white;
+    display: grid;
+    grid-template-columns: lfr lfr;
+}

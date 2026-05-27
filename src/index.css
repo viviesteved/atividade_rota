@@ -1,0 +1,25 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  background-image: url(assets/parede.jpg);
+}
+h1, h2, h3{
+  font-weight: 700;
+  line-height: 5rem;
+}
+
+li{
+  list-style: none;
+}
+
+a{
+  text-decoration: none;
+}
+@font-face {
+    font-family: 'GameOver';
+    src: url(assets/game_over.ttf);
+}

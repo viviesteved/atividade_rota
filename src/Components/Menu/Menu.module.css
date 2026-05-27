@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Jersey+10&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Nothing+You+Could+Do&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Jacquarda+Bastarda+9&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Jersey+10&display=swap');
+
+
+.navegacao{
+    height: 112px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: 5rem;
+    font-size: 50px;
+    padding-top: 30px;
+   background-image: linear-gradient(45deg,rgb(70, 175, 86), rgb(188, 255, 176), rgb(70, 175, 86));;
+    
+
+}
+.botao{
+    background-color: rgb(255, 228, 90);
+    border-radius: 10px;
+    padding: 100;
+    font-family: "Jersey 10", sans-serif;
+    box-shadow: 5px 5px rgb(108, 131, 197);
+   
+
+}
+.logo {
+  
+    display: flex;
+    position: relative;
+    left: -10%;
+}
+
+
+   
+
+.logo img{
+     background-color: rgb(142, 71, 82);
+     border-radius: 100000000px;
+       width: 90px;
+    height: 90px;
+
+}
+h2{
+    color: rgb(19, 69, 91);
+    font-size: 50px;
+     font-family: "Jersey 10", sans-serif;
+     padding: 15px;
+ 
+}
+
+@media (max-width: 774px){
+    .navegacao{
+        height: 72px;
+    }
+}
